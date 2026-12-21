@@ -1,4 +1,11 @@
 /*  your css code here. If applicable */
+.box_parent {
+height : 100vh;
+width : 100%;
+display : flex;
+	justify-content : center;
+	align-items : center;
+}
 
 
 .box_dimensions{
@@ -6,6 +13,9 @@
 	width : 200px;
 	border : 2px solid black;
 	background-color : lightblue;
+	display: flex;
+	  justify-content: center; /* Horizontal center */
+  align-items: center;     /* Vertical center */
 }
 
 .text_center{
