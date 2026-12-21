@@ -15,4 +15,8 @@
 
 .text_center{
 	color : purple;
+	text-align : center;
+	margin : 0;
+	padding : 0;
+	
 }
